@@ -98,26 +98,3 @@ INSERT INTO Order_Items VALUES
 (15, 519, 107, 1, 299.00), (16, 521, 109, 1, 25.00),
 (17, 523, 110, 2, 50.00), (18, 525, 105, 1, 450.00);
 
-
-
-1
-SELECT * FROM Customers
-
-2
-SELECT ProductName, Price FROM Products
-
-3 
-SELECT * FROM Customers
-WHERE City = 'Chicago'
-
-4
-SELECT Price FROM Products 
-WHERE Price = >100
-
-5
-SELECT Status FROM Orders 
-WHERE Status = 'Shipped'
-
-10
-SELECT OrderDate FROM Orders
-WHERE OrderDate BETWEEN 2024-01-01 AND 2024-02-01;

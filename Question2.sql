@@ -1,0 +1,1 @@
+SELECT ProductName, Price FROM Products;
